@@ -1,0 +1,28 @@
+실행 명령: python compare_search.py
+Python: 3.13.5
+종료 코드: 0
+
+정상 입력(일치 검색): PASS
+  개선 전 결과 수=3, 개선 후 결과 수=3
+검색 결과 없음: PASS
+  개선 전 결과 수=0, 개선 후 결과 수=0
+경계 상황(빈 문자열): PASS
+  개선 전 결과 수=0, 개선 후 결과 수=0
+잘못된/누락 입력(None): PASS
+  개선 전 결과 수=0, 개선 후 결과 수=0
+경계 상황(빈 폴더): PASS
+  개선 전 결과 수=0, 개선 후 결과 수=0
+전체 비교: PASS
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+
+검사 범위: before.py의 검색 반복문을 재현한 함수와 SearchEngine의 핵심 검색 결과 비교.
+브라우저 화면 전체 테스트는 아님.

@@ -1,0 +1,26 @@
+MyTextSearch ZIP 구성 확인
+
+[소스]
+before.py
+app.py
+search_engine.py
+sort_strategy.py
+history.py
+
+[비교 및 검사]
+compare_search.py
+test_added_features.py
+comparison_execution.txt
+additional_feature_test_result.txt
+test_result.txt
+
+[안내 및 예시]
+README.md
+requirements.txt
+AI_USAGE.md
+data/study.txt
+data/python.txt
+
+비교 범위:
+- 개선 전 검색 루프 재현 함수와 개선 후 SearchEngine의 핵심 검색 결과 비교
+- Flask 브라우저 UI의 실제 화면/통합 테스트는 포함하지 않음
